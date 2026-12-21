@@ -1,0 +1,6 @@
+bin/
+*.user
+.vs/
+obj/
+*.tmp
+Thumbs.db
